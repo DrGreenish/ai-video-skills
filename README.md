@@ -15,7 +15,7 @@ A small library of motion-graphics, sound and video-QA skills written for an AI 
 | شرح منتج — لقطة واحدة | `explainer-engaging` | شرح منتج | MIT | [skill-explainer-engaging.md](skill-explainer-engaging.md) |
 | إعلان سريع | `explainer-high-energy` | إعلان | MIT | [skill-explainer-high-energy.md](skill-explainer-high-energy.md) |
 
-الأرشيفان: [sound-effects-kit.zip](sound-effects-kit.zip) (المهارة كاملة + 110 مؤثر صوت CC0 + السكربتات)، و[extra-skills-kit.zip](extra-skills-kit.zip) (محرك motion-broll + الأنماط الثلاثة + الخطوط).
+الأرشيفان: [sound-effects-kit.zip](sound-effects-kit.zip) (المهارة كاملة + 109 مؤثر صوتي موثّق + السكربتات)، و[extra-skills-kit.zip](extra-skills-kit.zip) (محرك motion-broll + الأنماط الثلاثة + الخطوط).
 
 ## الاستخدام / How to use
 
@@ -26,7 +26,7 @@ A small library of motion-graphics, sound and video-QA skills written for an AI 
 ## الترخيص والنسبة / Licence and attribution
 
 - المهارات الخمس من مستودع **[Barty-Bart/motion-graphics](https://github.com/Barty-Bart/motion-graphics)** — رخصة MIT، حقوق النشر (c) 2026 Bart. النص الكامل في [LICENSE.txt](LICENSE.txt).
-- أصوات المكتبة (110 ملفًا) بترخيص **CC0 1.0**: حِزم Kenney (kenney.nl) ومساهمون من Freesound. القائمة الكاملة بالمصادر في `LICENSES.md` داخل الأرشيف.
+- أصوات المكتبة (109 ملفًا): كل ملف موثّق بمصدره ومؤلفه في `manifest.json` أو `LICENSES.md`. **108 ملفًا بترخيص CC0 1.0** (حِزم Kenney ومساهمون من Freesound)، و**ملف واحد (typing) من Mixkit** بترخيص Mixkit المجاني — وليس CC0.
 - الخطوط Geist وGeist Mono: SIL Open Font License 1.1. أيقونات Lucide: ISC.
 - فكرة تمرير الصوت من **Vox** (@Voxyz_ai)، والنسبة محفوظة كما طلبها صاحب المهارة.
 
